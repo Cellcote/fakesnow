@@ -2,6 +2,19 @@
 
 # Changelog
 
+## [0.15.2](https://github.com/tekumara/fakesnow/compare/v0.15.1...v0.15.2) (2026-12-29)
+
+
+### Features
+
+* list hybrid table keys in SHOW INDEXES and report is_hybrid ([#573](https://github.com/tekumara/fakesnow/issues/573)) ([7eb1619](https://github.com/tekumara/fakesnow/commit/7eb161995e55cf4b5aa34c4c9a3d5a1e39b4c955))
+* support length parameter on BINARY and VARBINARY types ([#550](https://github.com/tekumara/fakesnow/issues/550)) ([59cc752](https://github.com/tekumara/fakesnow/commit/59cc75239dc01dbe635ed88534093925bb337bc6))
+
+
+### Code Refactoring
+
+* unify column-extension length metadata and CTAS cast extraction ([1579970](https://github.com/tekumara/fakesnow/commit/157997051ed8cb8a1fe2279c5e5daa959367dcf4))
+
 ## [0.15.1](https://github.com/tekumara/fakesnow/compare/v0.15.0...v0.15.1) (2026-12-28)
 
 
